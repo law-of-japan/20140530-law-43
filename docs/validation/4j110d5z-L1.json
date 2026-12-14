@@ -1,0 +1,14 @@
+{
+  "diagnostics": [],
+  "results": [
+    {
+      "check": "L1",
+      "result": "pass"
+    }
+  ],
+  "target": {
+    "commit": "",
+    "path": "<repo>\\versions\\4j110d5z\\law.yaml",
+    "repository": "<repo>\\versions\\4j110d5z"
+  }
+}
